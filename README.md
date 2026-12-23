@@ -1,4 +1,4 @@
-![JAScripts HarvestingCreator](images/banner.png)
+![JAScripts HarvestingCreator](banner.png)
 
 # JAScripts_HarvestingCreator
 
@@ -19,11 +19,11 @@ Works with **QBOX, QBCore and ESX** (detected automatically).
 
 | Points and prop | Blip editor |
 |---|---|
-| ![Points and prop](images/02_points_and_prop.png) | ![Blip editor](images/03_blip.png) |
+| ![Points and prop](02_points_and_prop.png) | ![Blip editor](03_blip.png) |
 | **Rewards** | **Requirements** |
-| ![Rewards](images/04_rewards.png) | ![Requirements](images/05_requirements.png) |
+| ![Rewards](04_rewards.png) | ![Requirements](05_requirements.png) |
 | **Illegal zones** | **Statistics** |
-| ![Illegal zones](images/06_illegal.png) | ![Statistics](images/08_statistics.png) |
+| ![Illegal zones](06_illegal.png) | ![Statistics](08_statistics.png) |
 
 *The zones, items and numbers in the images are examples.*
 
